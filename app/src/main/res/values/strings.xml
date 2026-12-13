@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">YESMIN AI</string>
+    <string name="a11y_desc">Lets YESMIN press back/home, scroll, tap, read what is on screen and take screenshots ONLY when you ask. A notification is shown while this service is active. Passwords are never read.</string>
+</resources>
